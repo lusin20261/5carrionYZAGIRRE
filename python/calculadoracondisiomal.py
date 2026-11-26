@@ -1,0 +1,12 @@
+print("=====================")
+print("       mi calculadora de la marca pajaro hohohohohhohoo")
+print("=====================")
+while true:
+    print("")  
+    print("que operasion deseas realisar")
+    print("1.sumar")
+    print("2.resar")
+    print("3.multiplicasion")
+    print("4.division")
+    print("5potensia")
+    print("=======================")
